@@ -1,5 +1,6 @@
 # Abstract Factory
 
+> [GoF] 
 > "Provide an interface for creating families of related or dependent objects without specifying their concrete classes."
 
 Como enunciado, o pattern Abstract Factory tem como objetivos tornar a aplicação independente de como seus objetos são criados e tornar a comum criação de de objetos diferentes, porém dependentes ou relacionados entre si.
