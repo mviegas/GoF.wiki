@@ -2,7 +2,7 @@ Esse projeto tem como objetivo estudar os design patterns GoF. A wiki será comp
 
 ### Creational Patterns
 1. [Abstract Factory](https://github.com/mviegas/GoF/wiki/Abstract-Factory)
-2. [Builder]()
+2. [Builder](https://github.com/mviegas/GoF/wiki/Builder)
 3. [Factory Method]()
 4. [Prototype]()
 5. [Singleton]()
