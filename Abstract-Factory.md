@@ -10,6 +10,6 @@ Benefícios do uso deste pattern são:
 
 * Criação de Mocks para execução de testes unitários
 
-Pode ser usado como exemplo deste pattern, uma Factory para conexões com bancos de dados _[(ver código)]()_.
+Código de exemplo _[aqui]()_.
 
 **Importante**: o termo *abstract* faz referência ao uso de abstração através de uma interface, e não ao uso de uma classe abstrata, embora classes abstratas possam ser usadas para facilitar a implementação.
