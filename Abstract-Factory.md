@@ -1,7 +1,7 @@
 > [GoF] 
 > "Provide an interface for creating families of related or dependent objects without specifying their concrete classes."
 
-Como enunciado, o pattern Abstract Factory tem como objetivos tornar a aplicação independente de como seus objetos são criados e tornar a comum criação de de objetos diferentes, porém dependentes ou relacionados entre si.
+Este pattern tem como objetivos tornar a aplicação independente de como seus objetos são criados e tornar a comum criação de de objetos diferentes, porém dependentes ou relacionados entre si.
 
 Benefícios do uso deste pattern são:
 * Desacoplamento do código, centralizando a criação de objetos em um único lugar e tirando essa responsabilidade da aplicação, o que também facilita refactoring
