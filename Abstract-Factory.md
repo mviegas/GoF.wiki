@@ -10,6 +10,8 @@ Benefícios do uso deste pattern são:
 
 * Criação de Mocks para execução de testes unitários
 
-Código de exemplo _[aqui]()_.
+Código de exemplo _[aqui](https://github.com/mviegas/GoF/tree/master/MateusViegas.GoF/AbstractFactory)_.
 
 **Importante**: o termo *abstract* faz referência ao uso de abstração através de uma interface, e não ao uso de uma classe abstrata, embora classes abstratas possam ser usadas para facilitar a implementação.
+
+A implementação desse pattern faz referência direta ao conceito de injeção de dependências (DI), uma vez que a classe cliente possuirá a referência apenas à interface da factory. Dessa forma, a instanciação dos objetos será feita por um objeto resolvido em tempo de execução.
