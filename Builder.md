@@ -10,9 +10,9 @@ O pattern Builder é implementado através dos seguintes componentes:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Builder_UML_class_diagram.svg/500px-Builder_UML_class_diagram.svg.png)
 
-### Observações Importantes
+### Observações
 
- * _Builder vs Abstract Factory_: Enquanto o pattern Builder foca em construir um objeto complexo passo-a-passo, o pattern Abstract Factory foca em padronizar a construção de uma família de objetos relacionados ou dependentes entre si, sejam estes simples ou complexos. O Builder retorna o objeto construído como um produto de vários passos, já o Abstract Factory retorna o objeto construído imediatamente.
+_Builder vs Abstract Factory_: Enquanto o pattern Builder foca em construir um objeto complexo passo-a-passo, o pattern Abstract Factory foca em padronizar a construção de uma família de objetos relacionados ou dependentes entre si, sejam estes simples ou complexos. O Builder retorna o objeto construído como um produto de vários passos, já o Abstract Factory retorna o objeto construído imediatamente.
 
 ### Exemplo
 
