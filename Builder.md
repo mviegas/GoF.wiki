@@ -10,11 +10,13 @@ O pattern Builder é implementado através dos seguintes componentes:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Builder_UML_class_diagram.svg/500px-Builder_UML_class_diagram.svg.png)
 
+### Observações Importantes
 
+ * _Builder vs Abstract Factory_: Enquanto o pattern Builder foca em construir um objeto complexo passo-a-passo, o pattern Abstract Factory foca em padronizar a construção de uma família de objetos relacionados ou dependentes entre si, sejam estes simples ou complexos. O Builder retorna o objeto construído como um produto de vários passos, já o Abstract Factory retorna o objeto construído imediatamente.
 
 ### Exemplo
 
-Seja o seguinte exemplo: uma lanchonete do tipo fast-food que vende três tipos de menus (bebida, prato principal, acompanhamento e sobremesa)de refeição: um combo infantil, um combo "saudável" e um combo principal. Nesse caso foi criada uma interface IComboBuilder que exerce o papel de _Builder abstrato_ e especifica que as mesmas partes dos combos devem ser montadas para todo Combo que for pedido. 
+Uma lanchonete do tipo fast-food que vende três tipos de menus (bebida, prato principal, acompanhamento e sobremesa)de refeição: um combo infantil, um combo "saudável" e um combo principal. Nesse caso foi criada uma interface IComboBuilder que exerce o papel de _Builder abstrato_ e especifica que as mesmas partes dos combos devem ser montadas para todo Combo que for pedido. 
 
 ```c#
 public interface IComboBuilder
