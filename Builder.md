@@ -101,7 +101,7 @@ public class Combo
 }
 ```
 
-Finalmente, quem for efetuar o pedido necessita apenas chamar o _Director_ e este saberá executar o pedido conforme solicitado.
+Finalmente, quem for efetuar o pedido necessita apenas passar o _Builder_ correspondente ao combo do pedido para o _Director_ e este saberá executar o pedido conforme solicitado.
 
 ```c#
 public Combo PlaceOrder(string input)
