@@ -1,1 +1,1 @@
-.
+> "Definir uma interface para criar um objeto, mas deixa as subclasses decidirem que classe instanciar. O Factory Method permite adiar a instanciação para subclasses." [GoF]
