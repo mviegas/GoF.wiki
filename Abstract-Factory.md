@@ -27,7 +27,9 @@ Código de exemplo completo _[aqui](https://github.com/mviegas/GoF/tree/master/M
 ### Vantagens
 
 _Isolamento de classes concretas_: a responsabilidade de criação está encapsulada na factory, de forma que o cliente manipula instâncias através das classes abstratas e está isolado da implementação.
+
 _Facilidade na troca de famílias de produtos_: a factory concreta só aparece no código no lugar onde é instanciada. Dessa forma, fica fácil mudar a factory concreta que a aplicação usa como também trocar toda uma família de produtos.
+
 _Maior consistência de produtos_: os produtos de uma família são projetados para serem usados somente naquela família, o que é facilitado neste pattern.
 
 ### Desvantagens
